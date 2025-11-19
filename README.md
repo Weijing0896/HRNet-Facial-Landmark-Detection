@@ -1,5 +1,7 @@
 # High-resolution networks (HRNets) for facial landmark detection
 
+English | [简体中文](README_zh-CN.md)
+
 ## News
 - [2020/03/13] Our paper is accepted by TPAMI: [Deep High-Resolution Representation Learning for Visual Recognition](https://arxiv.org/pdf/1908.07919.pdf).
 
